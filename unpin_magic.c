@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MIT */
 /* unpin-magic -- feed file's compiled magic database to libmagic from the
  * binary's embedded ZIP instead of a compiled-in xxd array.
  *

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MIT */
 #ifndef UNPIN_MAGIC_H
 #define UNPIN_MAGIC_H
 
